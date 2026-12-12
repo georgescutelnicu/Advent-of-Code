@@ -1,7 +1,7 @@
-## 2026 Progress
+## 2026 Progress 
 ### Missing Solutions
 
-**Part 1**: Day 7, Day 10 <br>
+**Part 1**: Day 7, Day 10, Day 12 <br>
 **Part 2**: Day 6, Day 7, Day 8, Day 9, Day 10, Day 11
 
 ## 2025 Progress
